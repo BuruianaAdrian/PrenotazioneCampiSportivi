@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox prefHeight="530.0" prefWidth="666.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="_4ain.prenotazionecampi.controller.Controller">
+   <children>
+      <VBox prefHeight="530.0" prefWidth="234.0">
+         <children>
+            <Label text="Nome:" />
+            <TextField fx:id="nome" editable="false" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="26.0" prefWidth="227.0">
+               <VBox.margin>
+                  <Insets bottom="40.0" />
+               </VBox.margin>
+            </TextField>
+            <Label prefHeight="18.0" prefWidth="37.0" text="Tipo:" />
+            <TextField fx:id="tipo" editable="false" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="26.0" prefWidth="227.0">
+               <VBox.margin>
+                  <Insets bottom="40.0" />
+               </VBox.margin>
+            </TextField>
+            <Label prefHeight="18.0" prefWidth="49.0" text="Stato:" />
+            <TextField fx:id="stato" editable="false" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="26.0" prefWidth="227.0">
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </TextField>
+            <Button mnemonicParsing="false" onAction="#prossimoCampo" text="Prossimo Campo">
+               <VBox.margin>
+                  <Insets top="20.0" />
+               </VBox.margin>
+            </Button>
+            <Label text="Nome Utente:">
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </Label>
+            <TextField fx:id="nomeUtente" maxWidth="-Infinity" prefHeight="26.0" prefWidth="227.0">
+               <VBox.margin>
+                  <Insets bottom="20.0" />
+               </VBox.margin>
+            </TextField>
+            <Label text="Ora:" />
+            <TextField fx:id="ora" maxWidth="-Infinity" prefHeight="26.0" prefWidth="227.0" />
+            <Button mnemonicParsing="false" onAction="#prenotaCampo" text="Prenota Campo">
+               <VBox.margin>
+                  <Insets top="20.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+      </VBox>
+      <HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="530.0" prefWidth="433.0">
+         <children>
+            <VBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="530.0" prefWidth="434.0">
+               <children>
+                  <ComboBox fx:id="comboBox" prefWidth="150.0">
+                     <VBox.margin>
+                        <Insets bottom="10.0" />
+                     </VBox.margin>
+                  </ComboBox>
+                  <Button mnemonicParsing="false" onAction="#showCampo" text="Vedi Dettagli">
+                     <VBox.margin>
+                        <Insets bottom="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <RadioButton mnemonicParsing="false" text="Ordina per nome" />
+                  <RadioButton mnemonicParsing="false" text="Ordina per ora" />
+                  <TextArea fx:id="textArea" maxHeight="-Infinity" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="339.0" prefWidth="434.0">
+                     <VBox.margin>
+                        <Insets top="75.0" />
+                     </VBox.margin></TextArea>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</HBox>
